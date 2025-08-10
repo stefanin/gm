@@ -1,0 +1,17 @@
+#main-view {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.table-responsive {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+/* Stile per le immagini nella tabella */
+.product-image {
+    max-width: 60px;
+    max-height: 60px;
+    cursor: pointer;
+}
